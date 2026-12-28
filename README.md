@@ -16,24 +16,26 @@ st211-quizzes-6705142024/
 ├── week2/    Test case design
 ├── week3/    Assertions and validation
 ├── week4/    Markers and fixtures
-├── week5/    Parameterized and data-driven tests
-├── week6/    First steps with mocks
+├── week5/    Parameterized testing
+├── week6/    Data-driven testing and first mocks
 ├── week7/    Mock behavior
-└── week8/    Unfinished
+├── week8/    Mocking and patching
+└── week9/    Code coverage
 ```
 
 ## What I worked on
 
 | Week | What I practised | Try this file | Status |
 |---|---|---|---|
-| 1 | Assertions and converting Roman numerals | `test_roman.py` | Done |
-| 2 | Grades, bank accounts and test independence | `test_independent.py` | Done |
-| 3 | Collections, floats, exceptions and a shopping cart | `test_negative.py` | Done |
-| 4 | Fixtures, custom markers, skip and xfail | `test_markers.py` | Done |
-| 5 | Parameters, fixtures and CSV/JSON test data | `test_param.py` | Needs a fix |
-| 6 | Creating a `Mock` and setting return values | `test_mock_basics.py` | Incomplete |
-| 7 | `return_value` and `side_effect` | `test_comparison.py` | Needs fixes |
-| 8 | Mocking and patching | None yet | Incomplete |
+| 1 | Assertions and converting Roman numerals | `test_roman.py` | Passing |
+| 2 | Grades, bank accounts and test independence | `test_independent.py` | Passing |
+| 3 | Collections, floats, validation and a shopping cart | `test_negative.py` | Passing |
+| 4 | Fixtures, custom markers, skip and xfail | `test_markers.py` | Passing |
+| 5 | Running one test with many inputs | `test_param.py` | Factorial tests failing |
+| 6 | CSV/JSON test data, parameterized fixtures and `Mock` | `test_csv_driven.py` | Passing |
+| 7 | `return_value` and `side_effect` | `test_comparison.py` | 3 tests failing |
+| 8 | Patching, retries and verifying calls | `test_retry.py` | Passing |
+| 9 | Coverage for access control and shipping | `test_shipping_complete.py` | Passing |
 
 ## Setup
 
