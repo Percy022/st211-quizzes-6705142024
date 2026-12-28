@@ -1,4 +1,4 @@
-from unittest import Mock, mock
+from unittest.mock import Mock
 
 def test_mock_returns_configured_value():
     mock = Mock()
