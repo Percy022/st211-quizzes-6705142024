@@ -1,11 +1,11 @@
 # ST211 Automated Software Testing
+## Weekly Activities
 
 **Student ID:** 6705142024  
-**University:** Siam University  
-**Program:** International Information Technology  
-**Semester:** 1/2026
+**Name:** PYAE PHYO PAING
 
-My weekly exercises for Automated Software Testing, written in Python with pytest.
+
+My weekly activities for Automated Software Testing, written in Python with pytest.
 
 ## Folder layout
 
